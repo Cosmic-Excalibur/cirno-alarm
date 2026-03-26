@@ -1,15 +1,17 @@
 [package]
-name = "baka"
+name = "baka_alarm"
 version = "0.1.0"
 edition = "2021"
-
-# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
 softbuffer = "0.4"
 soloud = "1.0.5"
 tiny-skia = "0.11"
 winit = "0.29"
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"
+chrono = "0.4"
+rand = "0.8"
 
 [target.'cfg(windows)'.build-dependencies]
 winres = "0.1"
