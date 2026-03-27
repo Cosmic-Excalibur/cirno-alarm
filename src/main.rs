@@ -81,7 +81,7 @@ fn main() {
     let event_loop = EventLoop::new().unwrap();
     let window = Rc::new(WindowBuilder::default()
         .with_inner_size(LogicalSize::new(128, 128))
-        .with_title("Cirno by Arrokoth233")
+        .with_title("Cirno Alarm")
         .with_decorations(false)
         .with_skip_taskbar(true)
         .with_resizable(false)

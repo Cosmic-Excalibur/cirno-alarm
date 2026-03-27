@@ -1,1 +1,6 @@
 /target
+.vscode/
+Cargo.lock
+cirno_alarm_config.toml
+baka_alarm.exe
+ringtones/
